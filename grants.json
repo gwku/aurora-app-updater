@@ -2,12 +2,12 @@
     "version": 1,
     "grants": [
         {
-            "code_hash": "76b1eb63233fb10a7724874fd1d743a0abc9dbcc4974ee2b3c7f0344b975aafc",
-            "package_name": "nl.marktplaats.android",
-            "display_name": "Marktplaats",
-            "icon_url": "https://play-lh.googleusercontent.com/oIrxiwucneW6zYkedCg1yu7IsSNvslAj0PPpSS0JACDbFLuKld1cYLHvXg_1ltIJK9SYJ7QQTfhiUQQb4tDrvEw",
-            "issued_at": 1788284153,
-            "expires_at": 1788888953
+            "code_hash": "4323e6ef920bbc322c37ae807c5a3d5df6d27dc34f8936c82fb940e930d58d07",
+            "package_name": "com.indevolt.smarthome",
+            "display_name": "INDEVOLT",
+            "icon_url": "https://play-lh.googleusercontent.com/TWX2dihKn_A-LcCpYo86rTR1grbR-_0tQtU8mwaiUJExg602N9YzAtDm_YujdOOnv_oAHOTawrz8E5XltaNm_Q",
+            "issued_at": 1797680852,
+            "expires_at": 1798285652
         }
     ]
 }
