@@ -8,6 +8,14 @@
             "icon_url": "https://play-lh.googleusercontent.com/TWX2dihKn_A-LcCpYo86rTR1grbR-_0tQtU8mwaiUJExg602N9YzAtDm_YujdOOnv_oAHOTawrz8E5XltaNm_Q",
             "issued_at": 1797680852,
             "expires_at": 1798285652
+        },
+        {
+            "code_hash": "0205ffebe3b67f7d25c720665b65ef1bfd0c6f6025692108b01bf5f2304d2e46",
+            "package_name": "com.igen.xiaomaizhidian",
+            "display_name": "SOLARMAN Smart",
+            "icon_url": "https://play-lh.googleusercontent.com/uTA7ZicB6dyXS3IbhbSMkN5wdQC0cVFuIqZhgOKlw_KhfF-N-OSJP8KkcFtlOMc_QvM8rxhXvvbDW9T-wBvdlA",
+            "issued_at": 1797680941,
+            "expires_at": 1798285741
         }
     ]
 }
